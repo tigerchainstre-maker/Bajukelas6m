@@ -1,0 +1,2 @@
+# Bajukelas6m
+Pertama
